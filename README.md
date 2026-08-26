@@ -1,6 +1,6 @@
 # HW Lost & Found ImamU app
 
-A clean, modern Flutter UI for a campus **Lost and Found** screen.
+A clean, modern Flutter UI for a campus Lost and Found screen.<br>
 Done for Tuwaiq IMSIU club - Flutter BootCamp.
 
 ---
